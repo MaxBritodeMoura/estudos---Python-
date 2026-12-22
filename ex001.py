@@ -8,4 +8,4 @@ dia = 11 # um valor
 Mes = 'Mar' # uma str
 data = 2006 # um numero int
 
-print(f"")
+print(f"Eu nasci em {dia}, do {Mes}, de {data}.")
